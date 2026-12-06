@@ -1,0 +1,5 @@
+Lab exe
+
+1. git status
+2. git branch --show-current
+3. git switch // to create a new branch
